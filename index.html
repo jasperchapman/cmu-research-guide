@@ -76,11 +76,8 @@ details p{margin-top:0}
 .me p:last-child{margin-bottom:0}
 figure{margin:0 0 24px}
 figure img{width:100%;height:auto;display:block}
+.robot{max-width:520px}
 figcaption{font-size:14px;color:var(--mute);padding-top:8px}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0 0 32px}
-.stats div{border-top:3px solid var(--red);padding-top:8px}
-.stats b{display:block;font:600 32px/1.1 "Source Serif 4",Georgia,serif}
-.stats span{font-size:14px;color:var(--mute);line-height:1.35;display:block}
 .award{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:24px;align-items:start}
 .award figure{margin:0}
 .award img{border:1px solid var(--line)}
@@ -95,7 +92,6 @@ footer p{margin:0 0 .6em}
   .tabs button{padding:8px 12px}
   .me{grid-template-columns:96px minmax(0,1fr);gap:16px}
   .me img{width:96px;height:120px}
-  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
   .award{grid-template-columns:1fr}
   .award figure{max-width:260px}
   table,thead,tbody,tr,td{display:block}
@@ -117,7 +113,7 @@ footer p{margin:0 0 .6em}
 <div class="notice">Unofficial student guide. Not affiliated with Carnegie Mellon University.</div>
 <header><div class="wrap">
   <a class="site" href="#top">Research at CMU</a>
-  <nav aria-label="Main"><a href="#me">My research</a><a href="#steps">Steps</a><a href="#funding">Funding</a><a href="#email">Email template</a><a href="#faq">FAQ</a></nav>
+  <nav aria-label="Main"><a href="#steps">Steps</a><a href="#funding">Funding</a><a href="#email">Email template</a><a href="#faq">FAQ</a><a href="#me">My experience</a></nav>
 </div></header>
 
 <main id="top" class="wrap">
@@ -126,46 +122,6 @@ footer p{margin:0 0 .6em}
   <h1>Getting started in undergraduate research</h1>
   <p>You don't need experience to join a lab at CMU. Most students get started by emailing a few professors. Here's how to do it in five steps.</p>
 </div>
-
-<section id="me">
-  <h2>Who wrote this</h2>
-  <div class="me">
-    <img src="images/jasper.jpg" alt="Jasper Chapman" width="150" height="188">
-    <div>
-      <p>I'm Jasper Chapman, a Mechanical Engineering and Robotics student at CMU (Class of 2029). Since May 2026 I've been doing research in Professor Zeynep Temel's Zoom Lab at the Robotics Institute, working with PhD student Shashwat Singh.</p>
-      <p>This guide is the advice I'd give a friend who wants to start research here.</p>
-    </div>
-  </div>
-
-  <h3>My project: a robot that drives and flies</h3>
-  <p>Rescuers need eyes inside collapsed buildings. Small ground robots get stuck at stairs and rubble, and small drones run out of battery fast. I designed and built a palm-sized robot that does both. It drives on tank tracks with its arms folded, and when the path is blocked, propeller thrust snaps the arms open so it can fly over. Landing folds them again. Because the arms use a passive bistable mechanism, switching modes takes no extra motors.</p>
-  <figure>
-    <img src="images/drone.jpg" alt="Palm-sized black robot with folded arms, orange propellers and tank tracks, sitting on gravel" width="1200" height="900" loading="lazy">
-    <figcaption>The robot in driving mode, arms folded and tracks on the ground.</figcaption>
-  </figure>
-  <div class="stats">
-    <div><b>0</b><span>extra motors to switch modes</span></div>
-    <div><b>49%</b><span>narrower folded (174 to 85.8&nbsp;mm)</span></div>
-    <div><b>35°</b><span>steepest slope climbed on tracks alone</span></div>
-    <div><b>200&nbsp;g</b><span>total weight</span></div>
-  </div>
-
-  <div class="award">
-    <div>
-      <h3>What came out of it</h3>
-      <ul>
-        <li>I wrote SURF and SURG proposals for the project, the same programs in the <a href="#funding">funding table</a> below.</li>
-        <li>I gave a talk and presented a poster at the ROSE workshop at IROS 2026 in Pittsburgh, my first conference.</li>
-        <li>The poster won the workshop's <strong>Best Poster Award</strong>.</li>
-        <li>I'm now working on a journal paper about the robot.</li>
-      </ul>
-    </div>
-    <figure>
-      <img src="images/iros-poster.jpg" alt="IROS 2026 poster titled Palm-Scale Hybrid Aerial-Ground Robot for Confined and Unstructured Environments" width="640" height="836" loading="lazy">
-      <figcaption>My IROS 2026 poster.</figcaption>
-    </figure>
-  </div>
-</section>
 
 <section id="steps">
   <h2>Five steps</h2>
@@ -273,6 +229,39 @@ Thank you,
   <details><summary>A professor said their lab is full.</summary><p>Thank them and ask if you can check back next semester or if they know another professor who's looking for undergrads.</p></details>
   <details><summary>I don't have a project to show.</summary><p>A class project, a club project, or a CAD model all work. Photos and a short description are enough.</p></details>
   <details><summary>I missed the SURG deadline.</summary><p>SURG takes applications six times a year, so you can apply in the next month on the list.</p></details>
+</section>
+
+<section id="me">
+  <h2>Where these steps took me</h2>
+  <div class="me">
+    <img src="images/jasper.jpg" alt="Jasper Chapman" width="150" height="188">
+    <div>
+      <p>I'm Jasper Chapman, a Mechanical Engineering and Robotics student (Class of 2029) and one of the students who put this guide together. The steps above are the ones I followed to get into research myself.</p>
+    </div>
+  </div>
+
+  <h3>What I got out of it</h3>
+  <p>In May 2026 I joined Professor Zeynep Temel's Zoom Lab at the Robotics Institute, working with PhD student Shashwat Singh. Together we built a palm-sized robot for search and rescue. It drives on tank tracks through tight spaces, and when the path is blocked, propeller thrust snaps its arms open so it can fly over. Landing folds the arms back, with no extra motors needed to switch modes.</p>
+  <figure class="robot">
+    <img src="images/robot.jpg" alt="Front view of a palm-sized black robot with tank tracks and orange propellers, arms folded" width="900" height="900" loading="lazy">
+    <figcaption>Our robot in driving mode, arms folded.</figcaption>
+  </figure>
+
+  <div class="award">
+    <div>
+      <ul>
+        <li>I wrote SURF and SURG proposals for the project, using the same programs in the <a href="#funding">funding table</a>.</li>
+        <li>I gave a talk and presented a poster at the ROSE workshop at IROS 2026 in Pittsburgh, my first conference.</li>
+        <li>Our poster won the workshop's <strong>Best Poster Award</strong>.</li>
+        <li>We're now working on a journal paper about the robot.</li>
+      </ul>
+      <p>It all started with a few emails. If you follow the steps above, you can get there too.</p>
+    </div>
+    <figure>
+      <img src="images/iros-poster.jpg" alt="IROS 2026 poster titled Palm-Scale Hybrid Aerial-Ground Robot for Confined and Unstructured Environments" width="640" height="836" loading="lazy">
+      <figcaption>Our IROS 2026 poster.</figcaption>
+    </figure>
+  </div>
 </section>
 
 </main>
