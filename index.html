@@ -71,16 +71,14 @@ details:first-of-type{border-top:1px solid var(--line)}
 summary{cursor:pointer;padding:14px 0;font-weight:600}
 details p{margin-top:0}
 
-.me{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:start;margin-bottom:28px}
-.me img{width:150px;height:188px;object-fit:cover;display:block;border-bottom:4px solid var(--red)}
-.me p:last-child{margin-bottom:0}
-figure{margin:0 0 24px}
-figure img{width:100%;height:auto;display:block}
-.robot{max-width:520px}
-figcaption{font-size:14px;color:var(--mute);padding-top:8px}
-.award{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:24px;align-items:start}
-.award figure{margin:0}
-.award img{border:1px solid var(--line)}
+.byline{display:flex;align-items:center;gap:14px;margin:0 0 16px}
+.byline img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.byline b{display:block;font-size:17px}
+.byline span{display:block;font-size:14px;color:var(--mute)}
+.project{display:grid;grid-template-columns:240px minmax(0,1fr);gap:24px;align-items:center;background:var(--gray);padding:20px;margin:8px 0 28px}
+.project img{width:100%;height:auto;display:block}
+.project p{margin:0}
+#me td:first-child{font-weight:600;width:140px}
 
 footer{background:#222;color:#ccc;font-size:14px;padding:32px 0;margin-top:20px}
 footer a{color:#fff}
@@ -90,10 +88,8 @@ footer p{margin:0 0 .6em}
   nav a{margin-left:14px;font-size:14px}
   .panel{padding:18px 18px 4px}
   .tabs button{padding:8px 12px}
-  .me{grid-template-columns:96px minmax(0,1fr);gap:16px}
-  .me img{width:96px;height:120px}
-  .award{grid-template-columns:1fr}
-  .award figure{max-width:260px}
+  .project{grid-template-columns:1fr;padding:16px}
+  .project img{max-width:280px}
   table,thead,tbody,tr,td{display:block}
   thead{display:none}
   tr{padding:12px 0;border-bottom:1px solid var(--line)}
@@ -233,35 +229,30 @@ Thank you,
 
 <section id="me">
   <h2>Where these steps took me</h2>
-  <div class="me">
-    <img src="images/jasper.jpg" alt="Jasper Chapman" width="150" height="188">
-    <div>
-      <p>I'm Jasper Chapman, a Mechanical Engineering and Robotics student (Class of 2029) and one of the students who put this guide together. The steps above are the ones I followed to get into research myself.</p>
-    </div>
+  <div class="byline">
+    <img src="images/jasper.jpg" alt="Jasper Chapman" width="64" height="64">
+    <div><b>Jasper Chapman</b><span>Mechanical Engineering and Robotics, Class of 2029</span></div>
   </div>
+  <p>I'm one of the students who put this guide together, and these are the steps I followed myself. They got me into Professor Zeynep Temel's Zoom Lab at the Robotics Institute, where I work with PhD student Shashwat Singh.</p>
 
-  <h3>What I got out of it</h3>
-  <p>In May 2026 I joined Professor Zeynep Temel's Zoom Lab at the Robotics Institute, working with PhD student Shashwat Singh. Together we built a palm-sized robot for search and rescue. It drives on tank tracks through tight spaces, and when the path is blocked, propeller thrust snaps its arms open so it can fly over. Landing folds the arms back, with no extra motors needed to switch modes.</p>
-  <figure class="robot">
+  <div class="project">
     <img src="images/robot.jpg" alt="Front view of a palm-sized black robot with tank tracks and orange propellers, arms folded" width="900" height="900" loading="lazy">
-    <figcaption>Our robot in driving mode, arms folded.</figcaption>
-  </figure>
-
-  <div class="award">
     <div>
-      <ul>
-        <li>I wrote SURF and SURG proposals for the project, using the same programs in the <a href="#funding">funding table</a>.</li>
-        <li>I gave a talk and presented a poster at the ROSE workshop at IROS 2026 in Pittsburgh, my first conference.</li>
-        <li>Our poster won the workshop's <strong>Best Poster Award</strong>.</li>
-        <li>We're now working on a journal paper about the robot.</li>
-      </ul>
-      <p>It all started with a few emails. If you follow the steps above, you can get there too.</p>
+      <h3>Our project</h3>
+      <p>A palm-sized search and rescue robot that drives on tank tracks through tight spaces and flies over anything it can't drive past. Propeller thrust snaps its arms open for flight, and landing folds them back, with no extra motors.</p>
     </div>
-    <figure>
-      <img src="images/iros-poster.jpg" alt="IROS 2026 poster titled Palm-Scale Hybrid Aerial-Ground Robot for Confined and Unstructured Environments" width="640" height="836" loading="lazy">
-      <figcaption>Our IROS 2026 poster.</figcaption>
-    </figure>
   </div>
+
+  <table>
+    <thead><tr><th>Milestone</th><th>What happened</th></tr></thead>
+    <tbody>
+      <tr><td>Funding</td><td>Wrote SURF and SURG proposals for the project<small>The same programs in the <a href="#funding">funding table</a></small></td></tr>
+      <tr><td>Presenting</td><td>Gave a talk and a poster at the ROSE workshop, IROS 2026<small>My first conference, held in Pittsburgh</small></td></tr>
+      <tr><td>Recognition</td><td>Best Poster Award at the workshop</td></tr>
+      <tr><td>Next</td><td>Working on a journal paper about the robot</td></tr>
+    </tbody>
+  </table>
+  <p>If you follow the steps above, you can get there too.</p>
 </section>
 
 </main>
